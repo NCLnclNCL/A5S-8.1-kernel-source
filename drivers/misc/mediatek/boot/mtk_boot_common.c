@@ -340,9 +340,9 @@ static int oppo_get_boot_mode(char *oppo_boot_mode_char)
     pr_info("oppo_boot_mode: %d ",oppo_boot_mode);
 
 	sprintf(oppoBootModeInfo, "%d", oppo_boot_mode);
-#ifndef CONFIG_OPPO_COMMON_SOFT
+
 	oppoversion_info_set("bootMode", oppoBootModeInfo);
-#endif
+
     return 1;
 }
 __setup("oppo_boot_mode=", oppo_get_boot_mode);
